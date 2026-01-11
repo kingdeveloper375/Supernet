@@ -1,1 +1,9 @@
-# Supernet
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+    <h1>Salam Dünya! </h1>
+    <p>Bu mənim ilk GitHub saytımdır.</p>
+</body>
+</html>
